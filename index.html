@@ -83,7 +83,7 @@ footer a { color: inherit; }
   <div class="week" id="week" aria-hidden="true"></div>
   <div class="week-caption" id="week-caption"></div>
   <div class="links">
-    <a class="btn primary" href="leaveplan/">試用最新作品 →</a>
+    <a class="btn primary" href="idphoto/">試用最新作品 →</a>
     <a class="btn" href="https://github.com/weeklyship-ai">GitHub 原始碼</a>
   </div>
 
@@ -107,6 +107,11 @@ footer a { color: inherit; }
 <script>
 // Shipped apps, newest first. Add one entry per week.
 const APPS = [
+  {
+    week: 5, date: '2026-12-23', slug: 'idphoto', name: '證件照排版',
+    pitch: '一張 4×6 相紙印 8 張 2 吋照。標出頭頂和下巴，1 吋、2 吋、美簽尺寸自動裁好排滿；印出來大小不對，量一下就能補正。免註冊、照片不上傳，離線也能用。',
+    tags: ['證件照', '列印', '照片', '離線可用'],
+  },
   {
     week: 4, date: '2026-12-09', slug: 'lucky-draw', name: '尾牙抽獎機',
     pitch: '尾牙、春酒的抽獎工具：Excel 名單貼上、寫好獎項，投影到大螢幕按空白鍵抽。沒到場當場重抽、按錯可復原、抽完匯出名單。免註冊、名單不上傳，會場沒網路也能用。',
